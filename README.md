@@ -1,4 +1,4 @@
-[![Ayush Rathore • Electronic Systems Engineering • IIT Madras](./intro.gif)](https://ayushrathore99.github.io/)
+![Ayush Rathore](https://raw.githubusercontent.com/ayushrathore99/ayushrathore99/main/intro%5B1%5D.gif)
 
 <p align="center">
   <a href="https://ayushrathore99.github.io/"><img alt="Open interactive portfolio" src="https://img.shields.io/badge/OPEN_PORTFOLIO-00E5FF?style=for-the-badge&logo=githubpages&logoColor=020713"></a>
